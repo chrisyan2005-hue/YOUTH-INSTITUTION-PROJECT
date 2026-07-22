@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOUTH Institution - Formulaire d'Adhésion</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <main class="container">
+        
+        <div class="info-banner">
+            <p><strong>YOUTH INSTITUTION - RECHERCHE ET FORMATION DE JEUNES LEADERS</strong></p>
+            <p>Rejoignez un réseau engagé pour l'impact, l'entrepreneuriat et le développement de compétences clés.</p>
+            <p style="margin-top:10px;">
+                <a href="modules-cours.html" target="_blank" rel="noopener noreferrer">
+                    DÉCOUVRIR LE PROGRAMME DES COURS ET LES MODULES DE FORMATION
+                </a>
+            </p>
+        </div>
+
+        <form id="youth-form">
+            <section class="form-card">
+                <h2 class="card-title">1. IDENTITÉ ET CONTACT</h2>
+                <div class="form-group">
+                    <label for="candidat-phone">NUMÉRO WHATSAPP*</label>
+                    <input type="text" id="candidat-phone" placeholder="Ex +225 07 00 00 00 00" required>
+                </div>
+
+                <div class="form-group col">
+                    <label for="candidat-email">Adresse Email*</label>
+                    <input type="text" id="candidat-email" placeholder="Ex exemple@.com" required>
+                </div>
+            </section>
+
+            <section class="form-card">
+                <h2 class="card-title">2. PROFIL ET PÔLE SOUHAITÉ</h2>
+                <div class="form-row">
+                    <div class="form-group col">
+                        <label for="niveau-etude">Statut / Activité*</label>
+                        <select id="niveau-etude" required>
+                            <option value="" disabled selected>--Choisissez Votre Statut--</option>
+                            <option value="BTS">Étudiant BTS</option>
+                            <option value="Licence">Étudiant LICENCE</option>
+                            <option value="Master">Étudiant MASTER</option>
+                            <option value="Doctorat">Étudiant DOCTORAT</option>
+                            <option value="Professionnel">Professionnel / Actif</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group col">
+                        <label for="voeux">Après la Formation</label>
+                        <select id="voeux" required>
+                            <option value="" disabled selected>--Choisissez--</option>
+                            <option value="Financement">Financement de projet</option>
+                            <option value="Stage">Stage d'Immersion</option>
+                            <option value="Autre">Autre----</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="motivations">Motivations pour rejoindre YOUTH Institution*</label>
+                    <textarea id="objectifs" placeholder="Expliquez brièvement vos objectifs..." required></textarea>
+                </div>
+            </section>
+
+            <section class="form-card">
+                <h2 class="card-title">3. DISPONIBILITÉ</h2>
+                <div class="form-row">
+                    <div class="form-group col">
+                        <label for="dispo-rencontres">Disponibilité pour les rencontres</label>
+                        <input type="text" id="dispo-rencontres" placeholder="Précisez vos jours et heures de disponibilité..." required>
+                    </div>          
+                </div>
+            </section>
+
+            <section class="form-card">
+                <h2 class="card-title">4. DESTINATAIRE</h2>
+                <div class="form-group">
+                    <label for="destinataire">ENVOYER LE FORMULAIRE À*</label>
+                    <select id="destinataire" required>
+                        <option value="225070747492870">Mr Coulibaly (070747492870)</option>
+                        <option value="2250704010062">Mme Yao (0704010062)</option>
+                    </select>
+                </div>
+            </section>
+
+            <div class="form-action">
+                <button type="submit" class="submit-btn">Générer ma Fiche Officielle (PDF)</button> 
+            </div>
+        </form>
+
+        <footer class="signature-footer">
+            <p>© 2026 Conçu et développé par <strong>Mr Coulibaly</strong></p>
+        </footer>
+    </main>
+    <script src="servs.js"></script>
+</body>
+</html>
